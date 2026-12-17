@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-17",
+  "fuente": "Rutas por Granada · datos de ejemplo para 2.º DAM (coordenadas aproximadas)",
+  "rutas": [
+    {
+      "id": "gr-ruta-001",
+      "titulo": "Granada nazarí: Alhambra y Generalife",
+      "descripcion": "Recorrido por el conjunto monumental, de la Alcazaba a los jardines del Generalife (la visita interior requiere entrada).",
+      "zona": "Alhambra",
+      "dificultad": "MEDIA",
+      "distanciaKm": 3.5,
+      "duracionMin": 180,
+      "imagenUrl": null,
+      "puntos": [
+        {
+          "orden": 1,
+          "nombre": "Puerta de la Justicia",
+          "descripcion": "Acceso monumental al recinto.",
+          "latitud": 37.1756,
+          "longitud": -3.589
+        },
+        {
+          "orden": 2,
+          "nombre": "Palacio de Carlos V",
+          "descripcion": "Palacio renacentista dentro de la Alhambra.",
+          "latitud": 37.1765,
+          "longitud": -3.5891
+        },
+        {
+          "orden": 3,
+          "nombre": "Alcazaba",
+          "descripcion": "Parte más antigua del recinto, con la Torre de la Vela.",
+          "latitud": 37.1772,
+          "longitud": -3.5916
+        },
+        {
+          "orden": 4,
+          "nombre": "Generalife",
+          "descripcion": "Palacio y jardines de recreo de los sultanes nazaríes.",
+          "latitud": 37.177,
+          "longitud": -3.5836
+        }
+      ]
+    },
+    {
+      "id": "gr-ruta-002",
+      "titulo": "Ruta de los aljibes del Albaicín",
+      "descripcion": "El agua en la Granada andalusí: aljibes que abastecían al barrio.",
+      "zona": "Albaicín",
+      "dificultad": "MEDIA",
+      "distanciaKm": 2.8,
+      "duracionMin": 100,
+      "imagenUrl": null,
+      "puntos": [
+        {
+          "orden": 1,
+          "nombre": "Aljibe del Rey",
+          "descripcion": "Sede de la Fundación Agua Granada.",
+          "latitud": 37.1823,
+          "longitud": -3.5935
+        },
+        {
+          "orden": 2,
+          "nombre": "Aljibe de San Nicolás",
+          "descripcion": "Junto al mirador de San Nicolás.",
+          "latitud": 37.1811,
+          "longitud": -3.5926
+        },
+        {
+          "orden": 3,
+          "nombre": "Aljibe de Trillo",
+          "descripcion": "En la cuesta del mismo nombre.",
+          "latitud": 37.1806,
+          "longitud": -3.5903
+        },
+        {
+          "orden": 4,
+          "nombre": "Aljibe del Gato",
+          "descripcion": "En la calle Panaderos, cerca de Plaza Larga.",
+          "latitud": 37.1833,
+          "longitud": -3.5914
+        }
+      ]
+    },
+    {
+      "id": "gr-ruta-003",
+      "titulo": "Paseo del Genil",
+      "descripcion": "Paseo llano junto al río Genil, desde el Paseo del Salón hasta el Puente Romano.",
+      "zona": "Genil",
+      "dificultad": "FACIL",
+      "distanciaKm": 3.0,
+      "duracionMin": 70,
+      "imagenUrl": null,
+      "puntos": [
+        {
+          "orden": 1,
+          "nombre": "Paseo del Salón",
+          "descripcion": "Paseo arbolado del siglo XIX.",
+          "latitud": 37.17,
+          "longitud": -3.5975
+        },
+        {
+          "orden": 2,
+          "nombre": "Basílica de las Angustias",
+          "descripcion": "Templo de la patrona de Granada.",
+          "latitud": 37.1707,
+          "longitud": -3.5986
+        },
+        {
+          "orden": 3,
+          "nombre": "Puente Romano",
+          "descripcion": "Puente sobre el Genil, de origen medieval.",
+          "latitud": 37.1655,
+          "longitud": -3.6012
+        }
+      ]
+    },
+    {
+      "id": "gr-ruta-004",
+      "titulo": "Granada barroca",
+      "descripcion": "Templos barrocos del norte del centro histórico, de San Juan de Dios a la Cartuja.",
+      "zona": "Centro",
+      "dificultad": "FACIL",
+      "distanciaKm": 2.2,
+      "duracionMin": 80,
+      "imagenUrl": null,
+      "puntos": [
+        {
+          "orden": 1,
+          "nombre": "Basílica de San Juan de Dios",
+          "descripcion": "Una de las grandes obras del barroco español.",
+          "latitud": 37.1797,
+          "longitud": -3.6033
+        },
+        {
+          "orden": 2,
+          "nombre": "Hospital Real",
+          "descripcion": "Sede del rectorado de la Universidad de Granada.",
+          "latitud": 37.1852,
+          "longitud": -3.6016
+        },
+        {
+          "orden": 3,
+          "nombre": "Monasterio de la Cartuja",
+          "descripcion": "Famoso por su sacristía barroca.",
+          "latitud": 37.1924,
+          "longitud": -3.5995
+        }
+      ]
+    }
+  ]
+}
